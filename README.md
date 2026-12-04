@@ -4,6 +4,8 @@ Companion repository for the seven-day **Learn AI Filmmaking** series by Micheal
 
 **Watch the films:** https://cxbxmxcx.github.io/learn-ai-filmmaking/
 
+**The full course:** *Learn AI Filmmaking* is now a free 83-lesson video course on YouTube, from logline to premiere, one lesson a day from 6 December 2026. Course page: https://micheal-lanham.com/courses/learn-ai-filmmaking/ · lesson files: https://github.com/cxbxmxcx/learn-ai-filmmaking-course · the book: https://micheal-lanham.com/books/learn-ai-filmmaking/
+
 | Day | Film | Length | Watch | Prompt |
 |---|---|---|---|---|
 | 1 | One Shot, One Story | 12 s | [watch](https://cxbxmxcx.github.io/learn-ai-filmmaking/day-1-one-shot-one-story/) | [prompts/day-1-one-shot-one-story.md](prompts/day-1-one-shot-one-story.md) |
